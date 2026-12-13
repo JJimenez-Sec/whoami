@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="bg-ink-950">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#0b1224">
+    <meta name="color-scheme" content="dark">
 
     <title>Jesús Jiménez | Ciberseguridad &amp; IA</title>
     <meta name="description"
@@ -18,7 +19,7 @@
     <!-- Open Graph (vista previa al compartir en LinkedIn, WhatsApp, etc.) -->
     <meta property="og:type" content="website">
     <meta property="og:locale" content="es_ES">
-    <meta property="og:title" content="Jesús Jiménez | Ciberseguridad & IA">
+    <meta property="og:title" content="Jesús Jiménez | Ciberseguridad &amp; IA">
     <meta property="og:description"
         content="Estudiante de ASIR con perfil en ciberseguridad e IA. Abierto a oportunidades como analista SOC junior.">
     <meta property="og:url" content="https://jjimenez-sec.github.io/whoami/">
@@ -31,11 +32,13 @@
     <link rel="icon" href="adjuntos/logo.svg" type="image/svg+xml">
     <link rel="icon" href="adjuntos/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="adjuntos/apple-touch-icon.png">
+    <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/main.js" defer></script>
 </head>
 
-<body class="font-sans bg-gray-50 text-gray-800">
+<body class="bg-ink-950 font-sans text-slate-300 antialiased selection:bg-cyan-400/30 selection:text-white">
 
     <!-- Iconos SVG (Font Awesome Free 6, CC BY 4.0 - https://fontawesome.com/license/free) -->
     <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
@@ -51,234 +54,298 @@
         <symbol id="i-download" viewBox="0 0 512 512"><path d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 242.7-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7 288 32zM64 352c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-101.5 0-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352 64 352zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></symbol>
         <symbol id="i-linkedin" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></symbol>
         <symbol id="i-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol>
+        <symbol id="i-external" viewBox="0 0 512 512"><path d="M352 0c-12.9 0-24.6 7.8-29.6 19.8s-2.2 25.7 6.9 34.9L370.7 96 201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L416 141.3l41.4 41.4c9.2 9.2 22.9 11.9 34.9 6.9s19.8-16.6 19.8-29.6l0-128c0-17.7-14.3-32-32-32L352 0zM80 32C35.8 32 0 67.8 0 112L0 432c0 44.2 35.8 80 80 80l320 0c44.2 0 80-35.8 80-80l0-112c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 112c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-320c0-8.8 7.2-16 16-16l112 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 32z"/></symbol>
     </svg>
 
     <a href="#main"
-        class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:bg-white focus:text-blue-900 focus:px-4 focus:py-2 focus:rounded">Saltar
+        class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-md focus:bg-cyan-400 focus:px-4 focus:py-2 focus:font-medium focus:text-ink-950">Saltar
         al contenido</a>
 
-    <nav class="gradient-bg text-white shadow-lg sticky top-0 z-50" aria-label="Principal">
-        <div class="container mx-auto px-6 py-3">
-            <div class="flex justify-between items-center">
-                <a href="#top" class="flex items-center space-x-4">
-                    <img src="adjuntos/logo.svg" alt="" width="40" height="40" class="w-10 h-10">
-                    <span class="font-bold text-xl">Jesús Jiménez</span>
+    <!-- ===================== Navegación ===================== -->
+    <nav id="nav" class="sticky top-0 z-50 border-b border-white/5 bg-ink-950/75 backdrop-blur-md transition-shadow"
+        aria-label="Principal">
+        <div class="mx-auto max-w-6xl px-6">
+            <div class="flex h-16 items-center justify-between">
+                <a href="#top" class="flex items-center gap-3 rounded-md">
+                    <img src="adjuntos/logo.svg" alt="" width="36" height="36" class="h-9 w-9">
+                    <span class="font-semibold tracking-tight text-white">Jesús Jiménez</span>
                 </a>
 
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#about" class="hover:text-blue-300 transition">Sobre mí</a>
-                    <a href="#certifications" class="hover:text-blue-300 transition">Formación</a>
-                    <a href="#contact" class="hover:text-blue-300 transition">Contacto</a>
+                <div class="hidden items-center gap-8 font-mono text-sm md:flex">
+                    <a href="#about" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
+                    <a href="#certifications" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
+                    <a href="#contact" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
+                    <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
+                        class="rounded-md border border-cyan-400/40 px-3 py-1.5 text-cyan-300 transition hover:border-cyan-400 hover:bg-cyan-400/10">cv.pdf</a>
                 </div>
 
-                <button id="menu-toggle" type="button" class="md:hidden p-2 rounded" aria-label="Abrir menú"
-                    aria-expanded="false" aria-controls="mobile-menu">
-                    <svg class="w-6 h-6 fill-current" aria-hidden="true"><use href="#i-bars"></use></svg>
+                <button id="menu-toggle" type="button" class="rounded-md p-2 text-slate-200 md:hidden"
+                    aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+                    <svg class="h-6 w-6 fill-current" aria-hidden="true"><use href="#i-bars"></use></svg>
                 </button>
             </div>
 
-            <div id="mobile-menu" class="md:hidden hidden mt-4 pb-2 flex flex-col space-y-4">
-                <a href="#about" class="hover:text-blue-300 transition">Sobre mí</a>
-                <a href="#certifications" class="hover:text-blue-300 transition">Formación</a>
-                <a href="#contact" class="hover:text-blue-300 transition">Contacto</a>
+            <div id="mobile-menu" class="hidden flex flex-col gap-1 pb-4 font-mono text-sm md:hidden">
+                <a href="#about" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
+                <a href="#certifications" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
+                <a href="#contact" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
+                <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
+                    class="rounded-md px-2 py-2 text-cyan-300 hover:bg-white/5">cv.pdf</a>
             </div>
         </div>
     </nav>
 
-    <header id="top" class="gradient-bg text-white py-20">
-        <div class="container mx-auto px-6 text-center">
-            <div class="max-w-4xl mx-auto">
-                <p class="font-mono text-lg md:text-xl text-cyan-300 mb-4" aria-hidden="true"><span
-                        class="text-slate-400">~$</span> whoami<span class="prompt-cursor">_</span></p>
-                <h1 class="text-4xl md:text-6xl font-bold mb-6">Jesús Jiménez</h1>
-                <p class="text-xl md:text-2xl mb-8 text-blue-200">Ciberseguridad &amp; Inteligencia Artificial | Hacking
-                    Ético</p>
-                <div class="flex flex-wrap justify-center gap-4">
+    <!-- ===================== Cabecera ===================== -->
+    <header id="top" class="hero-bg relative overflow-hidden">
+        <div class="mx-auto grid max-w-6xl items-center gap-14 px-6 py-20 md:py-28 lg:grid-cols-[1.1fr_1fr]">
+            <div>
+                <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-sm text-emerald-300">
+                    <span class="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>
+                    Disponible: prácticas y SOC junior
+                </p>
+                <p class="mb-3 font-mono text-lg text-cyan-300" aria-hidden="true"><span
+                        class="text-slate-500">~$</span> whoami<span class="prompt-cursor">_</span></p>
+                <h1 class="mb-5 text-5xl font-extrabold tracking-tight text-white md:text-7xl">Jesús Jiménez</h1>
+                <p class="mb-6 text-xl text-slate-300 md:text-2xl">
+                    Ciberseguridad &amp; Inteligencia Artificial
+                    <span class="mt-1 block text-cyan-300"><span class="text-slate-500" aria-hidden="true">// </span>Hacking Ético</span>
+                </p>
+                <p class="mb-9 max-w-xl leading-relaxed text-slate-400">
+                    Estudiante de ASIR con perfil en ciberseguridad. Traslado años de diagnóstico y mantenimiento de
+                    sistemas al análisis de vulnerabilidades, con fundamentos en inteligencia artificial.
+                </p>
+                <div class="flex flex-wrap gap-4">
                     <a href="#contact"
-                        class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">Contáctame</a>
+                        class="rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-ink-950 shadow-lg shadow-cyan-400/20 transition hover:bg-cyan-300">Contáctame</a>
                     <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
-                        class="inline-flex items-center gap-2 border border-blue-400 hover:bg-blue-900 text-white px-6 py-3 rounded-lg font-medium transition">
-                        <svg class="w-4 h-4 fill-current" aria-hidden="true"><use href="#i-download"></use></svg>
+                        class="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-6 py-3 font-medium text-white transition hover:border-slate-500 hover:bg-white/5">
+                        <svg class="h-4 w-4 fill-current" aria-hidden="true"><use href="#i-download"></use></svg>
                         Descargar CV <span class="sr-only">(PDF)</span></a>
                 </div>
+            </div>
+
+            <!-- Ventana de terminal (decorativa: su contenido se repite en la página) -->
+            <div class="terminal" aria-hidden="true">
+                <div class="flex items-center gap-2 border-b border-white/5 px-4 py-3">
+                    <span class="h-3 w-3 rounded-full bg-[#ff5f57]/80"></span>
+                    <span class="h-3 w-3 rounded-full bg-[#febc2e]/80"></span>
+                    <span class="h-3 w-3 rounded-full bg-[#28c840]/80"></span>
+                    <span class="ml-3 font-mono text-xs text-slate-500">jesus@whoami: ~</span>
+                </div>
+                <pre class="overflow-x-auto p-5 font-mono text-[13px] leading-7 text-slate-300 sm:text-sm"><code><span class="text-cyan-400">~$</span> whoami
+jesus.jimenez
+<span class="text-cyan-400">~$</span> cat perfil.txt
+<span class="text-slate-500">rol      </span> Analista SOC junior<span class="hidden text-slate-500 sm:inline"> (en formación)</span>
+<span class="text-slate-500">estudios </span> ASIR · perfil ciberseguridad
+<span class="text-slate-500">enfoque  </span> Ciberseguridad + IA
+<span class="text-cyan-400">~$</span> ls herramientas/
+<span class="text-sky-300">kali-linux/  nmap  metasploit  nessus</span>
+<span class="text-cyan-400">~$</span> <span class="prompt-cursor inline-block h-4 w-2 translate-y-0.5 bg-cyan-400"></span></code></pre>
             </div>
         </div>
     </header>
 
     <main id="main">
-        <section id="about" class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-16">Sobre mí</h2>
-                <div class="flex flex-col md:flex-row items-center">
-                    <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center">
-                        <div class="w-64 h-64 rounded-full overflow-hidden border-4 border-blue-500 shadow-xl">
-                            <img src="adjuntos/foto.webp" alt="Fotografía de Jesús Jiménez Monteagudo" width="256"
-                                height="256" class="w-full h-full object-cover">
+        <!-- ===================== Sobre mí ===================== -->
+        <section id="about" class="border-t border-white/5 py-24">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="section-head">
+                    <p><span aria-hidden="true">~$ </span>cat sobre-mi.md</p>
+                    <h2>Sobre mí</h2>
+                </div>
+                <div class="grid items-start gap-12 md:grid-cols-[280px_1fr]">
+                    <div class="mx-auto w-56 md:mx-0 md:w-full">
+                        <div class="photo-frame">
+                            <img src="adjuntos/foto.webp" alt="Fotografía de Jesús Jiménez Monteagudo" width="512"
+                                height="512" class="aspect-square w-full rounded-2xl object-cover">
                         </div>
                     </div>
-                    <div class="md:w-2/3 md:pl-12">
-                        <h3 class="text-2xl font-semibold mb-6">Ciberseguridad e IA aplicadas a entornos reales</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
+                    <div>
+                        <h3 class="mb-5 text-2xl font-semibold text-white">Ciberseguridad e IA aplicadas a entornos reales</h3>
+                        <p class="mb-10 max-w-3xl leading-relaxed text-slate-400">
                             Entusiasta de la informática con una sólida base en sistemas y hardware, evolucionando
-                            actualmente hacia la <strong>ciberseguridad</strong>. Tras años de experiencia en el
-                            diagnóstico y mantenimiento de equipos, estoy trasladando esa capacidad de resolución de
-                            problemas al <strong>análisis de vulnerabilidades</strong>. Formándome activamente en el
-                            ecosistema Kali Linux y en el uso de <strong>herramientas</strong> como Nmap, Metasploit y
-                            Nessus, combino el rigor técnico con <strong>fundamentos en inteligencia artificial</strong>
-                            y un enfoque analítico para identificar vectores de ataque en infraestructuras digitales.
+                            actualmente hacia la <strong class="font-semibold text-slate-200">ciberseguridad</strong>.
+                            Tras años de experiencia en el diagnóstico y mantenimiento de equipos, estoy trasladando esa
+                            capacidad de resolución de problemas al <strong class="font-semibold text-slate-200">análisis
+                                de vulnerabilidades</strong>. Formándome activamente en el ecosistema Kali Linux y en el
+                            uso de <strong class="font-semibold text-slate-200">herramientas</strong> como Nmap,
+                            Metasploit y Nessus, combino el rigor técnico con <strong
+                                class="font-semibold text-slate-200">fundamentos en inteligencia artificial</strong> y un
+                            enfoque analítico para identificar vectores de ataque en infraestructuras digitales.
                         </p>
-                        <ul class="grid grid-cols-2 md:grid-cols-3 gap-4 mt-8">
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-search"></use></svg>
-                                <p class="font-medium">Análisis de vulnerabilidades</p>
-                            </li>
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-shield"></use></svg>
-                                <p class="font-medium">Respuesta ante incidentes</p>
-                            </li>
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-brain"></use></svg>
-                                <p class="font-medium">Fundamentos de IA</p>
-                            </li>
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-server"></use></svg>
-                                <p class="font-medium">Administración Windows/Linux</p>
-                            </li>
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-network"></use></svg>
-                                <p class="font-medium">Seguridad en redes</p>
-                            </li>
-                            <li class="bg-blue-50 p-4 rounded-lg text-center">
-                                <svg class="w-8 h-8 mx-auto mb-2 fill-blue-500" aria-hidden="true"><use href="#i-chart"></use></svg>
-                                <p class="font-medium">Análisis de resultados</p>
-                            </li>
+                        <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-search"></use></svg>Análisis de vulnerabilidades</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-shield"></use></svg>Respuesta ante incidentes</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-brain"></use></svg>Fundamentos de IA</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-server"></use></svg>Administración Windows/Linux</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-network"></use></svg>Seguridad en redes</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-chart"></use></svg>Análisis de resultados</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="certifications" class="py-20 bg-gray-50">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-16">Mi formación</h2>
-                <div class="max-w-3xl mx-auto">
-                    <ol class="space-y-8">
-                        <li class="relative pl-8 timeline-item">
-                            <div class="absolute left-0 top-0 w-4 h-4 bg-blue-500 rounded-full" aria-hidden="true"></div>
-                            <article class="bg-white p-6 rounded-lg shadow-md card-hover transition">
-                                <h3 class="font-bold text-xl">Grado Superior en Administración de Sistemas Informáticos
-                                    en Red con perfil en Ciberseguridad (online, en curso)</h3>
-                                <p class="text-gray-500 mb-4">iFP</p>
-                                <p class="text-gray-600 mb-6">
+        <!-- ===================== Formación ===================== -->
+        <section id="certifications" class="border-t border-white/5 bg-ink-900/60 py-24">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="section-head">
+                    <p><span aria-hidden="true">~$ </span>ls formacion/</p>
+                    <h2>Mi formación</h2>
+                </div>
+                <ol class="relative ml-2 space-y-8 border-l border-slate-800 md:ml-4">
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge badge-live">En curso</span>
+                                    <span class="badge">Online</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-white">Grado Superior en Administración de Sistemas
+                                    Informáticos en Red con perfil en Ciberseguridad</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">iFP</p>
+                                <p class="leading-relaxed text-slate-400">
                                     Formación técnica en administración de sistemas Windows y Linux, redes,
                                     virtualización y seguridad informática. Desarrollo de competencias en protección de
                                     infraestructuras, configuración segura de servicios, análisis de vulnerabilidades y
                                     aplicación de buenas prácticas de ciberseguridad en entornos empresariales.
                                 </p>
-                                <div class="flex justify-center">
-                                    <img src="adjuntos/ifp.webp" alt="Logotipo de iFP, Innovación en Formación Profesional"
-                                        width="896" height="448" loading="lazy" decoding="async"
-                                        class="w-full max-w-md h-auto rounded-lg shadow-lg">
+                            </div>
+                            <div class="logo-chip">
+                                <img src="adjuntos/ifp.webp" alt="Logotipo de iFP, Innovación en Formación Profesional"
+                                    width="896" height="448" loading="lazy" decoding="async" class="h-auto w-full">
+                            </div>
+                        </article>
+                    </li>
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge">Hasta 2.º curso</span>
                                 </div>
-                            </article>
-                        </li>
-                        <li class="relative pl-8 timeline-item">
-                            <div class="absolute left-0 top-0 w-4 h-4 bg-blue-500 rounded-full" aria-hidden="true"></div>
-                            <article class="bg-white p-6 rounded-lg shadow-md card-hover transition">
-                                <h3 class="font-bold text-xl">Grado en Ingeniería Informática (parcial)</h3>
-                                <p class="text-gray-500 mb-4">Universitat Jaume I</p>
-                                <p class="text-gray-600 mb-6">
+                                <h3 class="text-xl font-semibold text-white">Grado en Ingeniería Informática (parcial)</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Universitat Jaume I</p>
+                                <p class="leading-relaxed text-slate-400">
                                     Grado en Ingeniería Informática cursado hasta segundo año, con enfoque en
                                     programación, algoritmos, bases de datos y arquitectura de sistemas. Formación que
                                     consolidó una base técnica sólida y pensamiento estructurado aplicado al ámbito
                                     tecnológico.
                                 </p>
-                                <div class="flex justify-center">
-                                    <img src="adjuntos/uji.webp" alt="Logotipo de la Universitat Jaume I" width="396"
-                                        height="127" loading="lazy" decoding="async"
-                                        class="w-full max-w-md h-auto rounded-lg shadow-lg">
+                            </div>
+                            <div class="logo-chip">
+                                <img src="adjuntos/uji.webp" alt="Logotipo de la Universitat Jaume I" width="396"
+                                    height="127" loading="lazy" decoding="async" class="h-auto w-full">
+                            </div>
+                        </article>
+                    </li>
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge">2025</span>
+                                    <span class="badge">150 h · 6 ECTS</span>
+                                    <span class="badge">Verificación bajo solicitud</span>
                                 </div>
-                            </article>
-                        </li>
-                        <li class="relative pl-8 timeline-item">
-                            <div class="absolute left-0 top-0 w-4 h-4 bg-blue-500 rounded-full" aria-hidden="true"></div>
-                            <article class="bg-white p-6 rounded-lg shadow-md card-hover transition">
-                                <h3 class="font-bold text-xl">Curso universitario «Transformación digital: IA y Big Data»</h3>
-                                <p class="text-gray-500">Universidad Nebrija · 150 horas (6 ECTS)</p>
-                                <p class="text-gray-500 mb-4">Verificación bajo solicitud</p>
-                                <p class="text-gray-600 mb-6">
+                                <h3 class="text-xl font-semibold text-white">Curso universitario «Transformación digital:
+                                    IA y Big Data»</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Universidad Nebrija</p>
+                                <p class="leading-relaxed text-slate-400">
                                     Curso orientado a los fundamentos de la inteligencia artificial y el análisis de
                                     datos, abordando conceptos de machine learning, procesamiento de información y
                                     aplicación de modelos predictivos en distintos ámbitos tecnológicos.
                                 </p>
-                                <div class="flex justify-center">
-                                    <img src="adjuntos/nebrija.webp"
-                                        alt="Certificado de la Universidad Nebrija del curso Transformación Digital: IA y Big Data, con calificación de apto"
-                                        width="764" height="987" loading="lazy" decoding="async"
-                                        class="w-full max-w-md h-auto rounded-lg shadow-lg">
+                            </div>
+                            <a href="adjuntos/nebrija.webp" target="_blank" rel="noopener" class="cert-thumb">
+                                <img src="adjuntos/nebrija.webp"
+                                    alt="Certificado de la Universidad Nebrija del curso Transformación Digital: IA y Big Data, con calificación de apto"
+                                    width="764" height="987" loading="lazy" decoding="async"
+                                    class="mx-auto h-auto w-28 rounded-md">
+                                <span>ver certificado <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge">2025</span>
+                                    <span class="badge">6 h</span>
                                 </div>
-                            </article>
-                        </li>
-                        <li class="relative pl-8 timeline-item">
-                            <div class="absolute left-0 top-0 w-4 h-4 bg-blue-500 rounded-full" aria-hidden="true"></div>
-                            <article class="bg-white p-6 rounded-lg shadow-md card-hover transition">
-                                <h3 class="font-bold text-xl">Desarrollo con IA</h3>
-                                <p class="text-gray-500 mb-4">BIG School &amp; MoureDev</p>
-                                <p class="text-gray-600 mb-6">
+                                <h3 class="text-xl font-semibold text-white">Desarrollo con IA</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">BIG School &amp; MoureDev</p>
+                                <p class="leading-relaxed text-slate-400">
                                     Curso de iniciación al desarrollo con IA enfocado en fundamentos, uso de
                                     herramientas actuales y aplicación práctica en entornos tecnológicos.
                                 </p>
-                                <div class="flex justify-center">
-                                    <img src="adjuntos/bigschool.webp"
-                                        alt="Certificado de BIG School del curso de iniciación al desarrollo con IA"
-                                        width="896" height="671" loading="lazy" decoding="async"
-                                        class="w-full max-w-md h-auto rounded-lg shadow-lg">
-                                </div>
-                            </article>
-                        </li>
-                    </ol>
-                </div>
+                            </div>
+                            <a href="adjuntos/bigschool.webp" target="_blank" rel="noopener" class="cert-thumb">
+                                <img src="adjuntos/bigschool.webp"
+                                    alt="Certificado de BIG School del curso de iniciación al desarrollo con IA"
+                                    width="896" height="671" loading="lazy" decoding="async"
+                                    class="h-auto w-full rounded-md">
+                                <span>ver certificado <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
+                            </a>
+                        </article>
+                    </li>
+                </ol>
             </div>
         </section>
 
-        <section id="contact" class="py-20 gradient-bg text-white">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center mb-16">Ponte en contacto</h2>
-                <div class="max-w-2xl mx-auto">
-                    <p class="mb-10 text-center text-blue-100 leading-relaxed">
-                        Abierto a oportunidades como analista SOC junior, prácticas en ciberseguridad o proyectos donde
-                        la IA y la seguridad digital converjan. Si buscas un perfil técnico con mentalidad analítica y
-                        enfoque en aprendizaje continuo, estaré encantado de hablar contigo.
+        <!-- ===================== Contacto ===================== -->
+        <section id="contact" class="hero-bg relative border-t border-white/5 py-24">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="section-head">
+                    <p><span aria-hidden="true">~$ </span>./contactar.sh</p>
+                    <h2>Hablemos</h2>
+                </div>
+                <div>
+                    <p class="mb-10 max-w-3xl text-lg leading-relaxed text-slate-300">
+                        Abierto a oportunidades como <span class="text-white">analista SOC junior</span>, prácticas en
+                        ciberseguridad o proyectos donde la IA y la seguridad digital converjan. Si buscas un perfil
+                        técnico con mentalidad analítica y enfoque en aprendizaje continuo, estaré encantado de hablar
+                        contigo.
                     </p>
-                    <ul class="grid gap-6 sm:grid-cols-3">
+                    <ul class="grid gap-4 sm:grid-cols-2">
                         <li>
-                            <a href="mailto:jesusjimm003@gmail.com"
-                                class="flex flex-col items-center text-center p-4 rounded-lg hover:bg-white/10 transition">
-                                <span class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mb-3">
-                                    <svg class="w-5 h-5 fill-white" aria-hidden="true"><use href="#i-envelope"></use></svg>
+                            <a href="mailto:jesusjimm003@gmail.com" class="contact-card">
+                                <span class="contact-icon"><svg aria-hidden="true"><use href="#i-envelope"></use></svg></span>
+                                <span class="min-w-0">
+                                    <span class="contact-label">email</span>
+                                    <span class="contact-value [overflow-wrap:anywhere]">jesusjimm003@gmail.com</span>
                                 </span>
-                                <span class="font-medium">Correo electrónico</span>
-                                <span class="text-sm text-blue-100 [overflow-wrap:anywhere]">jesusjimm003@gmail.com</span>
                             </a>
                         </li>
                         <li>
-                            <a href="tel:+34[eliminado]"
-                                class="flex flex-col items-center text-center p-4 rounded-lg hover:bg-white/10 transition">
-                                <span class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mb-3">
-                                    <svg class="w-5 h-5 fill-white" aria-hidden="true"><use href="#i-phone"></use></svg>
+                            <a href="tel:+34[eliminado]" class="contact-card">
+                                <span class="contact-icon"><svg aria-hidden="true"><use href="#i-phone"></use></svg></span>
+                                <span>
+                                    <span class="contact-label">teléfono</span>
+                                    <span class="contact-value">[teléfono eliminado]</span>
                                 </span>
-                                <span class="font-medium">Teléfono</span>
-                                <span class="text-sm text-blue-100">[teléfono eliminado]</span>
                             </a>
                         </li>
                         <li>
                             <a href="https://www.linkedin.com/in/jesusjimm" target="_blank" rel="noopener noreferrer"
-                                class="flex flex-col items-center text-center p-4 rounded-lg hover:bg-white/10 transition">
-                                <span class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center mb-3">
-                                    <svg class="w-5 h-5 fill-white" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+                                class="contact-card">
+                                <span class="contact-icon"><svg aria-hidden="true"><use href="#i-linkedin"></use></svg></span>
+                                <span>
+                                    <span class="contact-label">linkedin</span>
+                                    <span class="contact-value">in/jesusjimm</span>
                                 </span>
-                                <span class="font-medium">LinkedIn</span>
-                                <span class="text-sm text-blue-100">linkedin.com/in/jesusjimm</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/JJimenez-Sec" target="_blank" rel="noopener noreferrer"
+                                class="contact-card">
+                                <span class="contact-icon"><svg aria-hidden="true"><use href="#i-github"></use></svg></span>
+                                <span>
+                                    <span class="contact-label">github</span>
+                                    <span class="contact-value">JJimenez-Sec</span>
+                                </span>
                             </a>
                         </li>
                     </ul>
@@ -287,36 +354,23 @@
         </section>
     </main>
 
-    <footer class="bg-gray-900 text-white py-12">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <div class="flex items-center space-x-4">
-                        <img src="adjuntos/logo.svg" alt="" width="40" height="40" loading="lazy" class="w-10 h-10">
-                        <span class="font-bold text-xl">Jesús Jiménez</span>
-                    </div>
-                    <p class="mt-4 text-gray-400 max-w-md">
-                        Estudiante de ASIR con especialización en ciberseguridad, enfocado en el aprendizaje continuo y
-                        en la aplicación de la inteligencia artificial a la seguridad digital.
-                    </p>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="https://www.linkedin.com/in/jesusjimm" target="_blank" rel="noopener noreferrer"
-                        aria-label="LinkedIn de Jesús Jiménez"
-                        class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition">
-                        <svg class="w-4 h-4 fill-current" aria-hidden="true"><use href="#i-linkedin"></use></svg>
-                    </a>
-                    <a href="https://github.com/JJimenez-Sec" target="_blank" rel="noopener noreferrer"
-                        aria-label="GitHub de Jesús Jiménez"
-                        class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition">
-                        <svg class="w-5 h-5 fill-current" aria-hidden="true"><use href="#i-github"></use></svg>
-                    </a>
-                </div>
+    <!-- ===================== Pie ===================== -->
+    <footer class="border-t border-white/5 py-10">
+        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 md:flex-row">
+            <div class="flex flex-col items-center gap-3 md:flex-row">
+                <img src="adjuntos/logo.svg" alt="" width="32" height="32" loading="lazy" class="h-8 w-8">
+                <p class="text-center text-sm text-slate-400 md:text-left">&copy; 2026 Jesús Jiménez Monteagudo · Ciberseguridad &amp; IA</p>
             </div>
-            <div class="border-t border-gray-800 mt-12 pt-8 text-center md:text-left">
-                <p class="text-gray-400">
-                    &copy; 2026 Jesús Jiménez Monteagudo | Ciberseguridad &amp; IA
-                </p>
+            <p class="text-center font-mono text-xs text-slate-400">sin cookies · sin rastreadores · sin dependencias externas</p>
+            <div class="flex gap-3">
+                <a href="https://www.linkedin.com/in/jesusjimm" target="_blank" rel="noopener noreferrer"
+                    aria-label="LinkedIn de Jesús Jiménez" class="social">
+                    <svg class="h-4 w-4 fill-current" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+                </a>
+                <a href="https://github.com/JJimenez-Sec" target="_blank" rel="noopener noreferrer"
+                    aria-label="GitHub de Jesús Jiménez" class="social">
+                    <svg class="h-5 w-5 fill-current" aria-hidden="true"><use href="#i-github"></use></svg>
+                </a>
             </div>
         </div>
     </footer>
