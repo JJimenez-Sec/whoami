@@ -231,6 +231,33 @@ jesus.jimenez
                     <p><span aria-hidden="true">~$ </span>ls proyectos/</p>
                     <h2>Proyectos</h2>
                 </div>
+                <div class="space-y-8">
+                <article class="edu-card">
+                    <div class="flex-1">
+                        <div class="mb-3 flex flex-wrap items-center gap-2">
+                            <span class="badge badge-live">En desarrollo</span>
+                            <span class="badge">Proyecto propio</span>
+                            <span class="badge">Código privado</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Lindero</h3>
+                        <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Plataforma self-hosted de auditoría de puertos y vulnerabilidades</p>
+                        <p class="mb-4 leading-relaxed text-slate-400">
+                            Nació de la auditoría que hice en las prácticas, donde vi que hacía falta una herramienta
+                            pensada para ese trabajo.
+                        </p>
+                        <ul class="list-disc space-y-2 pl-5 leading-relaxed text-slate-400 marker:text-cyan-400">
+                            <li>Motor CLI en Go que lanza escaneos de Nmap y consultas a la API de Shodan a partir de
+                                flujos YAML configurables. Guarda los resultados en SQLite y lleva una interfaz web local
+                                embebida en el binario (embed.FS).</li>
+                            <li>Integra inteligencia de vulnerabilidades de NVD y CISA KEV, genera informes PDF con marca
+                                temporal (módulo en Python) y exporta logs de auditoría.</li>
+                            <li>Incluye un asistente de IA que funciona con modelos locales (OpenWebUI) o con la API de
+                                Google AI Studio.</li>
+                        </ul>
+                        <p class="mt-5 font-mono text-xs leading-relaxed text-slate-400">Go, Python, SQLite, YAML, HTML,
+                            CSS, JavaScript, Ubuntu Server</p>
+                    </div>
+                </article>
                 <article class="edu-card">
                     <div class="flex-1">
                         <div class="mb-3 flex flex-wrap items-center gap-2">
@@ -261,6 +288,33 @@ jesus.jimenez
                             JavaScript, Caddy, Docker, Claude, MCP, WhatsApp Cloud API</p>
                     </div>
                 </article>
+                <article class="edu-card">
+                    <div class="flex-1">
+                        <div class="mb-3 flex flex-wrap items-center gap-2">
+                            <span class="badge">Proyecto intermodular ASIR</span>
+                            <span class="badge">dic 2026</span>
+                            <span class="badge">Equipo de 2</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">CyberEscape</h3>
+                        <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Plataforma web de concienciación en ciberseguridad</p>
+                        <p class="mb-4 leading-relaxed text-slate-400">
+                            Escape room virtual de 10 salas para concienciar sobre ciberseguridad, hecho con un compañero
+                            como proyecto intermodular de ASIR.
+                        </p>
+                        <ul class="list-disc space-y-2 pl-5 leading-relaxed text-slate-400 marker:text-cyan-400">
+                            <li>Antes de pasar a producción validamos la infraestructura en máquinas virtuales locales,
+                                para ahorrar costes y evitar fallos.</li>
+                            <li>Desplegado con Docker en un VPS (4 vCPU, 8 GB de RAM), detrás de BunkerWeb como WAF y
+                                proxy inverso, y monitorizado con Wazuh como SIEM.</li>
+                        </ul>
+                        <p class="mt-5 font-mono text-xs leading-relaxed text-slate-400">PHP, Apache, MySQL, HTML, CSS,
+                            JavaScript, Docker, BunkerWeb, Wazuh, Ubuntu 22.04 LTS</p>
+                        <a href="https://cyberescape-core4.duckdns.org/" target="_blank" rel="noopener noreferrer"
+                            class="mt-5 inline-flex items-center gap-2 font-mono text-sm text-cyan-300 hover:text-cyan-200">
+                            visitar cyberescape <svg class="h-3 w-3 fill-current" aria-hidden="true"><use href="#i-external"></use></svg></a>
+                    </div>
+                </article>
+                </div>
             </div>
         </section>
 
@@ -326,6 +380,29 @@ jesus.jimenez
                         <article class="edu-card">
                             <div class="flex-1">
                                 <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge">2026</span>
+                                    <span class="badge">6 h</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-white">Ciberseguridad y Hacking Ético</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">BIG School</p>
+                                <p class="leading-relaxed text-slate-400">
+                                    Jornadas sobre técnicas de detección de vulnerabilidades y defensa digital.
+                                </p>
+                            </div>
+                            <a href="adjuntos/bigschool-hacking.webp" target="_blank" rel="noopener" class="cert-thumb">
+                                <img src="adjuntos/bigschool-hacking.webp"
+                                    alt="Certificado de BIG School del curso de Ciberseguridad y Hacking Ético"
+                                    width="896" height="692" loading="lazy" decoding="async"
+                                    class="h-auto w-full rounded-md">
+                                <span>ver certificado <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
                                     <span class="badge">2025</span>
                                     <span class="badge">150 h · 6 ECTS</span>
                                     <span class="badge">Verificación bajo solicitud</span>
@@ -370,6 +447,41 @@ jesus.jimenez
                                     class="h-auto w-full rounded-md">
                                 <span>ver certificado <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
                             </a>
+                        </article>
+                    </li>
+                    <li class="relative pl-8 md:pl-10">
+                        <span class="timeline-dot" aria-hidden="true"></span>
+                        <article class="edu-card">
+                            <div class="flex-1">
+                                <div class="mb-3 flex flex-wrap items-center gap-2">
+                                    <span class="badge">2021</span>
+                                    <span class="badge">Online</span>
+                                </div>
+                                <h3 class="text-xl font-semibold text-white">C1b3rWall Academy</h3>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Policía Nacional y Universidad de Salamanca</p>
+                                <p class="leading-relaxed text-slate-400">
+                                    Dos módulos del curso online. «Redes y arquitecturas» (octubre y noviembre de 2021)
+                                    trata la ciberseguridad en redes, telecomunicaciones e infraestructuras críticas. El
+                                    módulo transversal de «Transformación digital» (septiembre y octubre de 2021) incluye
+                                    ciberseguridad, gestión de la innovación y blockchain.
+                                </p>
+                            </div>
+                            <div class="flex shrink-0 flex-wrap gap-3 self-start">
+                                <a href="adjuntos/c1b3rwall-redes.webp" target="_blank" rel="noopener" class="cert-thumb w-28 sm:w-36">
+                                    <img src="adjuntos/c1b3rwall-redes.webp"
+                                        alt="Certificado del módulo Redes y arquitecturas de C1b3rWall Academy"
+                                        width="764" height="1080" loading="lazy" decoding="async"
+                                        class="mx-auto h-auto w-20 rounded-md sm:w-24">
+                                    <span>redes <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
+                                </a>
+                                <a href="adjuntos/c1b3rwall-transformacion.webp" target="_blank" rel="noopener" class="cert-thumb w-28 sm:w-36">
+                                    <img src="adjuntos/c1b3rwall-transformacion.webp"
+                                        alt="Certificado del módulo Transformación digital de C1b3rWall Academy"
+                                        width="764" height="1080" loading="lazy" decoding="async"
+                                        class="mx-auto h-auto w-20 rounded-md sm:w-24">
+                                    <span>transformación <svg aria-hidden="true"><use href="#i-external"></use></svg></span>
+                                </a>
+                            </div>
                         </article>
                     </li>
                 </ol>
