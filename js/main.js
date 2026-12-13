@@ -1,8 +1,6 @@
-// Menú móvil y sombra de la barra al hacer scroll.
 document.addEventListener('DOMContentLoaded', () => {
     const toggle = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
-    const nav = document.getElementById('nav');
 
     if (toggle && menu) {
         const setOpen = (open) => {
@@ -18,9 +16,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    if (nav) {
-        const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
-        onScroll();
-        window.addEventListener('scroll', onScroll, { passive: true });
+    // Sin API del portapapeles (http o navegador antiguo) el botón se queda oculto.
+    const copy = document.getElementById('copy-email');
+    if (copy && navigator.clipboard) {
+        const label = copy.querySelector('span');
+        let timer;
+        copy.hidden = false;
+        copy.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(copy.dataset.copy);
+                label.textContent = 'Copiado';
+            } catch {
+                label.textContent = 'No se pudo copiar';
+            }
+            clearTimeout(timer);
+            timer = setTimeout(() => { label.textContent = 'Copiar'; }, 2000);
+        });
     }
 });

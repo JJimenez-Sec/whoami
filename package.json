@@ -1,7 +1,7 @@
 {
   "name": "whoami",
   "private": true,
-  "description": "Portfolio personal de Jesús Jiménez (ciberseguridad e IA)",
+  "description": "Web personal de Jesús Jiménez Monteagudo (ciberseguridad y sistemas)",
   "scripts": {
     "build": "tailwindcss -i ./css/input.css -o ./css/styles.css --minify",
     "dev": "tailwindcss -i ./css/input.css -o ./css/styles.css --watch"
