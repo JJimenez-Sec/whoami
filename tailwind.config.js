@@ -6,6 +6,7 @@ module.exports = {
     theme: {
         extend: {
             colors: {
+                // Paleta de la identidad >J_ (ver README)
                 ink: {
                     950: '#070d1a',
                     900: '#0b1224',
@@ -18,6 +19,7 @@ module.exports = {
             },
             fontFamily: {
                 sans: ['"Inter Variable"', ...defaultTheme.fontFamily.sans],
+                mono: ['"JetBrains Mono Variable"', ...defaultTheme.fontFamily.mono],
             },
         },
     },
