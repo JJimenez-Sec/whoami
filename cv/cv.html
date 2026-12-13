@@ -59,7 +59,16 @@
   <p class="sub">Go, Python, SQLite, YAML, HTML, CSS y JavaScript sobre Ubuntu Server</p>
   <ul>
     <li>Desarrollé en Go un motor CLI que lanza escaneos de Nmap y consultas a la API de Shodan a partir de flujos YAML configurables. Guarda los datos en SQLite y lleva una interfaz web local embebida en el binario (embed.FS).</li>
-    <li>Integré inteligencia de vulnerabilidades (NVD y CISA KEV), informes PDF con marca temporal (módulo en Python) y exportación de logs de auditoría. El asistente de IA embebido funciona con modelos locales (OpenWebUI) o una API externa (Google AI Studio).</li>
+    <li>Integré NVD y CISA KEV, informes PDF con marca temporal (módulo en Python) y exportación de logs de auditoría. El asistente de IA usa modelos locales (OpenWebUI) o Google AI Studio.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="head"><span><b>Sistema de reservas con asistente de IA</b> para un restaurante de Castelló</span><span class="date">Proyecto en equipo de 2, en pruebas, dic 2026</span></div>
+  <p class="sub">Python (FastAPI), PostgreSQL 16, JavaScript, Caddy, Docker, Claude con MCP y WhatsApp Cloud API</p>
+  <ul>
+    <li>Lo empezamos con un compañero para comprobar si era viable. Me encargué del diseño, la dirección técnica y el despliegue, con el desarrollo asistido por IA (Claude Code).</li>
+    <li>Web en 5 idiomas con reserva directa, filtro de alérgenos, pre-pedidos para grupos y panel para el personal. El asistente de WhatsApp solo actúa mediante 14 herramientas MCP del backend y no ve los teléfonos.</li>
+    <li>Pensado para el RGPD, con teléfonos cifrados, purga automática y copias cifradas. Tiene 43 tests automáticos.</li>
   </ul>
 </div>
 <div class="item">
@@ -73,15 +82,14 @@
 <div class="item">
   <div class="head"><span><b>Homelab de ciberseguridad e IA local</b></span><span class="date">Entorno propio, uso continuo</span></div>
   <ul>
-    <li>Practico pentesting y administración en máquinas virtuales (VirtualBox y VMware) con Kali, Ubuntu Server, Debian 12, Windows Server 2025 y Windows 11 Pro. Resuelvo máquinas vulnerables de DockerLabs y DVWA, y hago análisis básico de apps Android con apktool y jadx.</li>
-    <li>Tengo LLMs locales orientados a la privacidad (LM Studio y OpenWebUI) y servicios self-hosted en Docker. Automatizo tareas con Python, Bash y PowerShell.</li>
+    <li>Pentesting y administración en máquinas virtuales (VirtualBox y VMware) con Kali, Ubuntu Server, Debian 12, Windows Server 2025 y Windows 11 Pro. Máquinas vulnerables de DockerLabs y DVWA, análisis básico de apps Android (apktool y jadx), LLMs locales (LM Studio y OpenWebUI) y automatización con Python, Bash y PowerShell.</li>
   </ul>
 </div>
 <div class="item">
   <div class="head"><span><b>Otros proyectos</b></span><span class="date"></span></div>
   <ul>
-    <li><b>Suite multimedia multiplataforma</b> (GitHub). CLI en Batch y Bash que orquesta yt-dlp, ffmpeg y spotDL. Ahora la estoy pasando a una aplicación de escritorio en Rust.</li>
-    <li><b>Optimización de un userscript</b> (JavaScript). Con perfilado y optimización del código bajé su tiempo de ejecución de unos 1.446 ms a 256 ms, un 82 % menos.</li>
+    <li><b>Suite multimedia multiplataforma</b> (GitHub). CLI en Batch y Bash para yt-dlp, ffmpeg y spotDL, en migración a Rust.</li>
+    <li><b>Optimización de un userscript</b> (JavaScript). Con perfilado bajé su ejecución de unos 1.446 ms a 256 ms (82 % menos).</li>
   </ul>
 </div>
 
@@ -90,8 +98,8 @@
   <p><b>Ciberseguridad y auditoría:</b> Vulnerability Assessment, Attack Surface Management (OASM), Nmap, Nuclei, ffuf, Nessus, OpenVAS, Shodan, LinPEAS, GoPhish, apktool, jadx, Kali Linux</p>
   <p><b>SOC, redes y monitorización:</b> SIEM (Wazuh y Splunk), WAF (BunkerWeb), proxy inverso, DNS con Bind9, DHCP con Kea, SSH</p>
   <p><b>Sistemas y contenedores:</b> Linux (Ubuntu Server, Debian y Kali), Windows Server 2025, Samba AD, Apache, Docker, gestión de VPS, VirtualBox, VMware Workstation Pro</p>
-  <p><b>IA aplicada y automatización:</b> LLMs locales (LM Studio y OpenWebUI), integración de APIs de IA, agentes de código con IA a través de SSH y VS Code, Python, Bash, PowerShell</p>
-  <p><b>Lenguajes y bases de datos:</b> Go, Python, PHP, JavaScript, HTML, CSS, SQL (MySQL y SQLite), YAML, Batch, Rust (aprendiendo)</p>
+  <p><b>IA aplicada y automatización:</b> LLMs locales (LM Studio y OpenWebUI), integración de APIs de IA, servidores MCP, agentes de código con IA a través de SSH y VS Code, Python, Bash, PowerShell</p>
+  <p><b>Lenguajes y bases de datos:</b> Go, Python, PHP, JavaScript, HTML/CSS, MySQL, PostgreSQL, SQLite, YAML, Rust (aprendiendo)</p>
 </div>
 
 <h2>Formación</h2>

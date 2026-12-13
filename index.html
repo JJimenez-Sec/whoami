@@ -73,6 +73,7 @@
                 <div class="hidden items-center gap-8 font-mono text-sm md:flex">
                     <a href="#about" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
                     <a href="#experience" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>experiencia</a>
+                    <a href="#projects" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>proyectos</a>
                     <a href="#certifications" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
                     <a href="#contact" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
                     <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
@@ -88,6 +89,7 @@
             <div id="mobile-menu" class="hidden flex flex-col gap-1 pb-4 font-mono text-sm md:hidden">
                 <a href="#about" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
                 <a href="#experience" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>experiencia</a>
+                <a href="#projects" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>proyectos</a>
                 <a href="#certifications" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
                 <a href="#contact" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
                 <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
@@ -217,6 +219,46 @@ jesus.jimenez
                             <li>A partir de esa auditoría identifiqué la necesidad de una herramienta a medida, origen
                                 de mi proyecto Lindero.</li>
                         </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================== Proyectos ===================== -->
+        <section id="projects" class="border-t border-white/5 py-24">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="section-head">
+                    <p><span aria-hidden="true">~$ </span>ls proyectos/</p>
+                    <h2>Proyectos</h2>
+                </div>
+                <article class="edu-card">
+                    <div class="flex-1">
+                        <div class="mb-3 flex flex-wrap items-center gap-2">
+                            <span class="badge badge-live">En pruebas</span>
+                            <span class="badge">dic 2026</span>
+                            <span class="badge">Equipo de 2</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Sistema de reservas con asistente de IA</h3>
+                        <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Para un restaurante de Castelló, con un compañero</p>
+                        <p class="mb-4 leading-relaxed text-slate-400">
+                            Lo empezamos entre los dos para comprobar si era viable. Los clientes reservan desde una web en
+                            5 idiomas o, cuando se active, por WhatsApp con un asistente de IA (Claude). Mi parte ha sido el
+                            diseño, la dirección técnica y el despliegue, con el desarrollo asistido por IA (Claude Code).
+                        </p>
+                        <ul class="list-disc space-y-2 pl-5 leading-relaxed text-slate-400 marker:text-cyan-400">
+                            <li>El asistente no decide nada por su cuenta. Llama a 14 herramientas MCP de un backend propio
+                                en FastAPI y PostgreSQL 16, que asigna las mesas e impide las reservas dobles con una
+                                restricción de la base de datos.</li>
+                            <li>Los grupos eligen sus platos antes de llegar con un enlace personal, y la carta se filtra
+                                por los 14 alérgenos de la UE. El personal lo gestiona todo desde un panel.</li>
+                            <li>Pensado para el RGPD y la Ley de IA de la UE desde el principio. La IA nunca ve los
+                                teléfonos, los datos se cifran y se borran solos al vencer su plazo, y las copias de
+                                seguridad también van cifradas.</li>
+                            <li>Desplegado con Docker en un servidor de pruebas cerrado a Internet, con 43 tests
+                                automáticos. Falta contratar las API de WhatsApp y Anthropic y pasarlo a producción.</li>
+                        </ul>
+                        <p class="mt-5 font-mono text-xs leading-relaxed text-slate-400">Python, FastAPI, PostgreSQL 16,
+                            JavaScript, Caddy, Docker, Claude, MCP, WhatsApp Cloud API</p>
                     </div>
                 </article>
             </div>
