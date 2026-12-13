@@ -21,7 +21,7 @@
     <meta property="og:locale" content="es_ES">
     <meta property="og:title" content="Jesús Jiménez | Ciberseguridad &amp; IA">
     <meta property="og:description"
-        content="Estudiante de ASIR con perfil en ciberseguridad e IA. Abierto a oportunidades como analista SOC junior.">
+        content="Estudiante de ASIR con perfil en ciberseguridad e IA, en prácticas en Borealos. Abierto a oportunidades como analista SOC junior.">
     <meta property="og:url" content="https://jjimenez-sec.github.io/whoami/">
     <meta property="og:image" content="https://jjimenez-sec.github.io/whoami/adjuntos/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -72,6 +72,7 @@
 
                 <div class="hidden items-center gap-8 font-mono text-sm md:flex">
                     <a href="#about" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
+                    <a href="#experience" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>experiencia</a>
                     <a href="#certifications" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
                     <a href="#contact" class="nav-link"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
                     <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
@@ -86,6 +87,7 @@
 
             <div id="mobile-menu" class="hidden flex flex-col gap-1 pb-4 font-mono text-sm md:hidden">
                 <a href="#about" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>sobre-mí</a>
+                <a href="#experience" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>experiencia</a>
                 <a href="#certifications" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>formación</a>
                 <a href="#contact" class="rounded-md px-2 py-2 hover:bg-white/5"><span class="text-cyan-400" aria-hidden="true">./</span>contacto</a>
                 <a href="adjuntos/cv.pdf" download="CV_Jesus_Jimenez_Monteagudo.pdf" type="application/pdf"
@@ -110,8 +112,9 @@
                     <span class="mt-1 block text-cyan-300"><span class="text-slate-500" aria-hidden="true">// </span>Hacking Ético</span>
                 </p>
                 <p class="mb-9 max-w-xl leading-relaxed text-slate-400">
-                    Estudiante de ASIR con perfil en ciberseguridad. Traslado años de diagnóstico y mantenimiento de
-                    sistemas al análisis de vulnerabilidades, con fundamentos en inteligencia artificial.
+                    Estudiante de 2.º de ASIR con perfil en ciberseguridad, en prácticas en Borealos auditando la
+                    superficie expuesta con OpenVAS y OASM. Base en sistemas, redes y fundamentos de inteligencia
+                    artificial.
                 </p>
                 <div class="flex flex-wrap gap-4">
                     <a href="#contact"
@@ -134,11 +137,12 @@
                 <pre class="overflow-x-auto p-5 font-mono text-[13px] leading-7 text-slate-300 sm:text-sm"><code><span class="text-cyan-400">~$</span> whoami
 jesus.jimenez
 <span class="text-cyan-400">~$</span> cat perfil.txt
-<span class="text-slate-500">rol      </span> Analista SOC junior<span class="hidden text-slate-500 sm:inline"> (en formación)</span>
+<span class="text-slate-500">ahora    </span> Prácticas FCT · Borealos
 <span class="text-slate-500">estudios </span> ASIR · perfil ciberseguridad
 <span class="text-slate-500">enfoque  </span> Ciberseguridad + IA
+<span class="text-slate-500">objetivo </span> SOC N1 · ciberseguridad
 <span class="text-cyan-400">~$</span> ls herramientas/
-<span class="text-sky-300">kali-linux/  nmap  metasploit  nessus</span>
+<span class="text-sky-300">kali-linux/  nmap  openvas  wazuh</span>
 <span class="text-cyan-400">~$</span> <span class="prompt-cursor inline-block h-4 w-2 translate-y-0.5 bg-cyan-400"></span></code></pre>
             </div>
         </div>
@@ -162,26 +166,55 @@ jesus.jimenez
                     <div>
                         <h3 class="mb-5 text-2xl font-semibold text-white">Ciberseguridad e IA aplicadas a entornos reales</h3>
                         <p class="mb-10 max-w-3xl leading-relaxed text-slate-400">
-                            Entusiasta de la informática con una sólida base en sistemas y hardware, evolucionando
-                            actualmente hacia la <strong class="font-semibold text-slate-200">ciberseguridad</strong>.
-                            Tras años de experiencia en el diagnóstico y mantenimiento de equipos, estoy trasladando esa
-                            capacidad de resolución de problemas al <strong class="font-semibold text-slate-200">análisis
-                                de vulnerabilidades</strong>. Formándome activamente en el ecosistema Kali Linux y en el
-                            uso de <strong class="font-semibold text-slate-200">herramientas</strong> como Nmap,
-                            Metasploit y Nessus, combino el rigor técnico con <strong
-                                class="font-semibold text-slate-200">fundamentos en inteligencia artificial</strong> y un
-                            enfoque analítico para identificar vectores de ataque en infraestructuras digitales.
+                            Perfil junior en transición al mercado laboral. Curso 2.º de ASIR con perfil en
+                            ciberseguridad y estoy en prácticas FCT en Borealos, donde audito la superficie expuesta con
+                            <strong class="font-semibold text-slate-200">OpenVAS y OASM</strong>. Mi base viene de años
+                            montando, diagnosticando y reparando equipos, y la he ampliado en la formación y en proyectos
+                            y laboratorios propios: servicios en <strong class="font-semibold text-slate-200">Docker</strong>
+                            protegidos con WAF (BunkerWeb) y monitorizados con
+                            <strong class="font-semibold text-slate-200">SIEM (Wazuh)</strong>, auditoría con Nmap,
+                            Nuclei y Nessus, y <strong class="font-semibold text-slate-200">LLMs locales</strong>
+                            orientados a privacidad con automatización en Python, Bash y PowerShell.
                         </p>
                         <ul class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
                             <li class="skill"><svg aria-hidden="true"><use href="#i-search"></use></svg>Análisis de vulnerabilidades</li>
-                            <li class="skill"><svg aria-hidden="true"><use href="#i-shield"></use></svg>Respuesta ante incidentes</li>
-                            <li class="skill"><svg aria-hidden="true"><use href="#i-brain"></use></svg>Fundamentos de IA</li>
-                            <li class="skill"><svg aria-hidden="true"><use href="#i-server"></use></svg>Administración Windows/Linux</li>
-                            <li class="skill"><svg aria-hidden="true"><use href="#i-network"></use></svg>Seguridad en redes</li>
-                            <li class="skill"><svg aria-hidden="true"><use href="#i-chart"></use></svg>Análisis de resultados</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-chart"></use></svg>Superficie de ataque (ASM)</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-shield"></use></svg>Monitorización SIEM y WAF</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-brain"></use></svg>IA aplicada y automatización</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-server"></use></svg>Sistemas Windows/Linux</li>
+                            <li class="skill"><svg aria-hidden="true"><use href="#i-network"></use></svg>Redes y servicios</li>
                         </ul>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- ===================== Experiencia ===================== -->
+        <section id="experience" class="border-t border-white/5 py-24">
+            <div class="mx-auto max-w-6xl px-6">
+                <div class="section-head">
+                    <p><span aria-hidden="true">~$ </span>cat experiencia.log</p>
+                    <h2>Experiencia</h2>
+                </div>
+                <article class="edu-card">
+                    <div class="flex-1">
+                        <div class="mb-3 flex flex-wrap items-center gap-2">
+                            <span class="badge badge-live">En curso</span>
+                            <span class="badge">nov 2026 – mar 2027</span>
+                            <span class="badge">515 h</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Técnico en prácticas (FCT, CFGS ASIR)</h3>
+                        <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Borealos · consultora tecnológica</p>
+                        <ul class="list-disc space-y-2 pl-5 leading-relaxed text-slate-400 marker:text-cyan-400">
+                            <li>Instalé y puse en marcha OpenVAS y OASM (Attack Surface Management) para el análisis de
+                                vulnerabilidades.</li>
+                            <li>Audité la superficie expuesta de todos los dominios y subdominios con ambas herramientas
+                                para identificar servicios expuestos y vulnerabilidades.</li>
+                            <li>A partir de esa auditoría identifiqué la necesidad de una herramienta a medida, origen
+                                de mi proyecto Lindero.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -199,16 +232,19 @@ jesus.jimenez
                             <div class="flex-1">
                                 <div class="mb-3 flex flex-wrap items-center gap-2">
                                     <span class="badge badge-live">En curso</span>
+                                    <span class="badge">2025 – 2027</span>
                                     <span class="badge">Online</span>
                                 </div>
                                 <h3 class="text-xl font-semibold text-white">Grado Superior en Administración de Sistemas
                                     Informáticos en Red con perfil en Ciberseguridad</h3>
-                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">iFP</p>
+                                <p class="mb-4 mt-1 font-mono text-sm text-cyan-300">Planeta FP (iFP)</p>
                                 <p class="leading-relaxed text-slate-400">
                                     Formación técnica en administración de sistemas Windows y Linux, redes,
                                     virtualización y seguridad informática. Desarrollo de competencias en protección de
                                     infraestructuras, configuración segura de servicios, análisis de vulnerabilidades y
-                                    aplicación de buenas prácticas de ciberseguridad en entornos empresariales.
+                                    aplicación de buenas prácticas de ciberseguridad en entornos empresariales. Incluye
+                                    Hacking Ético y Servicios de Red e Internet; formación teórica hasta enero de 2027 y
+                                    prácticas hasta marzo de 2027.
                                 </p>
                             </div>
                             <div class="logo-chip">

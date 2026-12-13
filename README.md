@@ -43,6 +43,7 @@ css/input.css       Fuente de Tailwind (estilos propios incluidos)
 css/styles.css      CSS compilado (no editar a mano)
 js/main.js          Menú móvil y sombra de la barra
 fonts/              Tipografías (woff2)
+cv/cv.html          Fuente del CV (genera adjuntos/cv.pdf)
 adjuntos/           Logotipo, iconos, imágenes y CV
 ```
 
@@ -55,3 +56,10 @@ npm run build   # genera css/styles.css minificado
 ```
 
 Después de cambiar clases en `index.html`, ejecuta `npm run build` y sube también `css/styles.css`.
+
+## CV
+
+`adjuntos/cv.pdf` se genera desde `cv/cv.html` (una página A4, una columna, apto para ATS).
+Para actualizarlo: edita `cv/cv.html`, ábrelo en Chrome → Imprimir → Guardar como PDF
+(tamaño A4, márgenes "Predeterminados", sin encabezados ni pies) y sustituye `adjuntos/cv.pdf`.
+La versión pública no incluye teléfono.
