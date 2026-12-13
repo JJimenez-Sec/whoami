@@ -4,6 +4,20 @@ Portfolio personal de **Jesús Jiménez Monteagudo**: estudiante de ASIR con per
 
 🔗 **Web:** https://jjimenez-sec.github.io/whoami/
 
+## Identidad visual
+
+<img src="adjuntos/logo.svg" width="96" alt="Logotipo >J_">
+
+El símbolo `>J_` es un prompt de terminal escribiendo la inicial de Jesús, en referencia al comando `whoami` que da nombre al proyecto.
+
+| Uso | Color |
+|---|---|
+| Fondo (degradado) | `#1e3a8a` → `#0b1224` |
+| Acento (prompt y cursor) | `#22d3ee` |
+| Texto sobre fondo oscuro | `#ffffff` |
+
+Archivos: `adjuntos/logo.svg` (símbolo vectorial y favicon), `favicon-32.png`, `apple-touch-icon.png` (180×180, sin esquinas: iOS aplica su máscara) y `og-image.jpg` (1200×630, vista previa al compartir).
+
 ## Tecnología
 
 - HTML estático, sin dependencias en tiempo de ejecución ni CDNs externos.
@@ -24,7 +38,7 @@ index.html          Página principal
 css/input.css       Fuente de Tailwind (estilos propios incluidos)
 css/styles.css      CSS compilado (no editar a mano)
 js/main.js          Menú móvil
-adjuntos/           Imágenes, iconos y CV
+adjuntos/           Logotipo, iconos, imágenes y CV
 ```
 
 ## Desarrollo
